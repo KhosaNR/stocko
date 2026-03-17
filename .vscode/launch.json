@@ -1,0 +1,39 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "stocko",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "stocko (profile mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "stocko (release mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "ui: android",
+            "type": "dart",
+            "request": "launch",
+            "program": "${workspaceFolder}/lib/main.dart",
+            "args": [
+                "run",
+                "-d",
+                "emulator-5554",
+                "--target",
+                "lib/config/start_dev_android.dart",
+            ],
+            "cwd": "ui",
+        },
+    ]
+}
